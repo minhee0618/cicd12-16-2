@@ -11,4 +11,9 @@ public class HelloController {
     public String hi(){
         return "hi cicd2 github action ^&&&^";
     }
+
+    @GetMapping("/h2")
+    public String h2(){
+        return "hi 1216 cicd 2";
+    }
 }
